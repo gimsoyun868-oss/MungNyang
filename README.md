@@ -166,6 +166,8 @@
 
 ## Frontend
 
+Expo 앱의 실행 방법과 AI 프로필 사진 설정은 [앱 README](app/README.md)에서 확인할 수 있습니다.
+
 * React Native
 * Expo
 * TypeScript
