@@ -166,6 +166,8 @@
 
 ## Frontend
 
+Expo 앱 소스와 실행 방법은 [앱 README](app/README.md)에서 확인할 수 있습니다.
+
 * React Native
 * Expo
 * TypeScript
